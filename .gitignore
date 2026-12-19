@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# binários do go build (o nome é o da pasta)
+pongo/pongo
+
+# binário temporário que o Delve (debug do VS Code) cria na pasta do pacote
+__debug_bin*
